@@ -14,3 +14,5 @@
 3. ادفع — النشر يتم تلقائياً.
 
 الإصدار الحالي: 1.4 · SHA-256: `645d54cd114133b74f81d9df848bc7e872ac319d5cc953402303236b2922d5d4`
+
+<!-- deploy trigger: Pages branch deployment enabled 21 Dec 2026 -->
