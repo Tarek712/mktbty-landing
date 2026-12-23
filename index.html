@@ -76,6 +76,9 @@ nav a:hover{background:var(--surface2);color:var(--accent)}
 .btn:active{transform:scale(.98)}
 .btn-primary{background:var(--btn);color:var(--btn-text)}
 .btn-primary:hover{opacity:.92}
+.btn-outline{background:transparent;color:var(--text);border-color:var(--border)}
+.btn-outline:hover{background:var(--surface2)}
+.dl-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .btn-primary:disabled{opacity:.55;cursor:wait;transform:none}
 .btn-small{min-height:44px;padding:9px 20px;font-size:15px}
 .btn svg{width:19px;height:19px;flex:none}
@@ -283,10 +286,16 @@ footer .made{color:var(--text);font-weight:600;font-size:16px}
       <div class="download-card">
         <h2 class="sec">جاهز لبدء القراءة؟</h2>
         <p>حمّل «مكتبتي» الآن وخذ آلاف الكتب العربية معك أينما ذهبت.</p>
+        <div class="dl-actions">
         <button class="btn btn-primary btn-big" type="button" data-download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11M7.5 10.5L12 15l4.5-4.5M4.5 19.5h15"/></svg>
           <span>تحميل مكتبتي</span>
         </button>
+        <a class="btn btn-outline btn-big" href="https://com-tarik-mktbty.en.uptodown.com/android" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11M7.5 10.5L12 15l4.5-4.5M4.5 19.5h15"/></svg>
+          <span>حمّل من Uptodown</span>
+        </a>
+        </div>
         <p class="facts"><span>الإصدار 1.7.3</span><span>الحجم <bdi dir="ltr">11.5 MB</bdi></span><span>النظام <bdi dir="ltr">Android 8+</bdi></span><span>السعر مجاني</span></p>
         <p class="status" id="dlStatus" role="status" aria-live="polite"></p>
       </div>
